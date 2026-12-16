@@ -16,7 +16,8 @@ external fonts, or third-party runtime scripts.
 ## Deploy — 15 minutes
 
 ```sh
-cd ~/Development/hongkongkiwi/slapdrop
+git clone https://github.com/hongkongkiwi-cloudflare/cf-slapdrop.git
+cd cf-slapdrop
 pnpm install
 npx wrangler login
 npx wrangler d1 create slapdrop-db
